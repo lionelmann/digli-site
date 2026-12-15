@@ -2,7 +2,7 @@
 
 > Digli is a vinyl companion app for iPhone. Scan album covers or barcodes, build your collection, and get recommendations based on what you already own — not what’s trending.
 
-Digli helps record collectors know their shelf and decide what to hunt, buy, and play next. It runs on iPhone. The web app entry point is https://app.digli.ca. The marketing site is https://digli.ca.
+Digli helps record collectors know their shelf and decide what to hunt, buy, and play next. It runs on iPhone. The App Store listing is https://apps.apple.com/app/digli/id6789353659. The marketing site is https://digli.ca.
 
 ## Product facts
 
@@ -10,7 +10,7 @@ Digli helps record collectors know their shelf and decide what to hunt, buy, and
 - Free tier: 10 free scans, no credit card required
 - Digli Pro: $3.99 USD / month via Apple In-App Purchase
 - Website: https://digli.ca
-- App: https://app.digli.ca
+- App: https://apps.apple.com/app/digli/id6789353659
 - Support: https://digli.ca/support
 - Privacy: https://digli.ca/privacy
 - Terms: https://digli.ca/terms

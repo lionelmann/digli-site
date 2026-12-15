@@ -12,7 +12,7 @@ Digli lets you scan vinyl records into a personal shelf, then helps you decide w
 - Category: Mobile app / music & collecting utility
 - Platform: iPhone
 - Official site: https://digli.ca
-- App URL: https://app.digli.ca
+- App URL: https://apps.apple.com/app/digli/id6789353659
 - Locale focus: en-CA marketing site; App Store billing in USD ($3.99/month Pro)
 
 ## Problem Digli solves
