@@ -445,6 +445,12 @@ button {
   border-radius: 999px;
 }
 
+.phone picture {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .phone__screen {
   width: 100%;
   height: auto;
